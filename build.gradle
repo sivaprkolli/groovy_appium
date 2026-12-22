@@ -8,9 +8,11 @@ repositories {
 
 dependencies {
     testImplementation 'org.apache.groovy:groovy:4.0.24'
+    testImplementation 'org.apache.groovy:groovy-json:4.0.24'
     testImplementation 'org.spockframework:spock-core:2.4-M6-groovy-4.0'
     testImplementation 'io.appium:java-client:9.3.0'
     testImplementation 'org.seleniumhq.selenium:selenium-java:4.27.0'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
 }
 
 test {
