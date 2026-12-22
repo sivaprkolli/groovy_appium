@@ -20,7 +20,7 @@ class ShoppingSpec extends BaseSpec {
         loginPage.login("demouser", "testingfun99")
 
         then: "Product catalog is displayed after login"
-       // productsPage.isCatalogDisplayed()
+        productsPage.isCatalogDisplayed()
 
         when: "User adds the first product to cart and opens the bag"
         productsPage.addFirstProductToCart()
