@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="specs.LoginSpec" tests="1" skipped="0" failures="1" errors="0" timestamp="2026-12-23T13:16:55.273Z" hostname="GT0201.local" time="7.143">
+  <properties/>
+  <testcase name="Verify successful login" classname="specs.LoginSpec" time="7.142">
+    <failure message="org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: The instrumentation process cannot be initialized. Make sure the application under test does not crash and investigate the logcat output. &#10;Host info: host: 'GT0201.local', ip: 'fe80:0:0:0:142a:f3f1:41c:97b%en0'&#10;Build info: version: '4.27.0', revision: 'd6e718d134'&#10;System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.6.2', java.version: '21.0.12.1'&#10;Driver info: io.appium.java_client.android.AndroidDriver&#10;Command: [null, newSession {capabilities=[Capabilities {appium:app: /Users/shivak/Documents/Gro..., appium:appPackage: com.example.productcatalog, appium:appWaitActivity: com.example.productcatalog...., appium:automationName: UiAutomator2, appium:deviceName: Android Device, appium:disableWindowAnimation: true, appium:dontStopAppOnReset: true, appium:ignoreHiddenApiPolicyError: true, appium:newCommandTimeout: 120, appium:noReset: true, appium:platformVersion: 17.0, appium:skipDeviceInitialization: true, appium:skipLogcatCapture: true, appium:skipServerInstallation: true, appium:skipUnlock: true, platformName: ANDROID}]}]&#10;Capabilities {appium:app: /Users/shivak/Documents/Gro..., appium:appPackage: com.example.productcatalog, appium:appWaitActivity: com.example.productcatalog...., appium:automationName: UiAutomator2, appium:deviceName: Android Device, appium:disableWindowAnimation: true, appium:dontStopAppOnReset: true, appium:ignoreHiddenApiPolicyError: true, appium:newCommandTimeout: 120, appium:noReset: true, appium:platformVersion: 17.0, appium:skipDeviceInitialization: true, appium:skipLogcatCapture: true, appium:skipServerInstallation: true, appium:skipUnlock: true, platformName: ANDROID}" type="org.openqa.selenium.SessionNotCreatedException">org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: The instrumentation process cannot be initialized. Make sure the application under test does not crash and investigate the logcat output. 
+Host info: host: 'GT0201.local', ip: 'fe80:0:0:0:142a:f3f1:41c:97b%en0'
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.6.2', java.version: '21.0.12.1'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:app: /Users/shivak/Documents/Gro..., appium:appPackage: com.example.productcatalog, appium:appWaitActivity: com.example.productcatalog...., appium:automationName: UiAutomator2, appium:deviceName: Android Device, appium:disableWindowAnimation: true, appium:dontStopAppOnReset: true, appium:ignoreHiddenApiPolicyError: true, appium:newCommandTimeout: 120, appium:noReset: true, appium:platformVersion: 17.0, appium:skipDeviceInitialization: true, appium:skipLogcatCapture: true, appium:skipServerInstallation: true, appium:skipUnlock: true, platformName: ANDROID}]}]
+Capabilities {appium:app: /Users/shivak/Documents/Gro..., appium:appPackage: com.example.productcatalog, appium:appWaitActivity: com.example.productcatalog...., appium:automationName: UiAutomator2, appium:deviceName: Android Device, appium:disableWindowAnimation: true, appium:dontStopAppOnReset: true, appium:ignoreHiddenApiPolicyError: true, appium:newCommandTimeout: 120, appium:noReset: true, appium:platformVersion: 17.0, appium:skipDeviceInitialization: true, appium:skipLogcatCapture: true, appium:skipServerInstallation: true, appium:skipUnlock: true, platformName: ANDROID}
+	at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:114)
+	at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:75)
+	at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:61)
+	at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:176)
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:237)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+	at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:270)
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;init&gt;(RemoteWebDriver.java:174)
+	at io.appium.java_client.AppiumDriver.&lt;init&gt;(AppiumDriver.java:91)
+	at io.appium.java_client.AppiumDriver.&lt;init&gt;(AppiumDriver.java:103)
+	at io.appium.java_client.android.AndroidDriver.&lt;init&gt;(AndroidDriver.java:109)
+	at base.BaseSpec.setup(BaseSpec.groovy:45)
+</failure>
+  </testcase>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

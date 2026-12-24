@@ -1,0 +1,9 @@
+{
+  "platformName": "Android",
+  "platformVersion": "17.0",
+  "deviceName": "Android Device",
+  "automationName": "UiAutomator2",
+  "app": "/Users/shivak/Documents/Groovy_Spock/AppiumGroovySpock/BrowserStack.apk",
+  "appPackage": "com.example.productcatalog",
+  "appWaitActivity": "com.example.productcatalog.MainActivity"
+}
